@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-19T21:12:25.404Z",
+  "fetchedAt": "2026-12-20T21:30:09.724Z",
   "cityId": 50,
   "source": "MoMo Cinema public web API (undocumented)",
   "movies": [
@@ -16,49 +16,60 @@
       "trailerUrl": "https://www.youtube.com/watch?v=jZMjK1Y1Fv0",
       "autoplayTrailer": "https://www.youtube.com/watch?v=jZMjK1Y1Fv0",
       "ratingPoint": 8.7,
-      "ratingTotal": 2580,
+      "ratingTotal": 3392,
       "momoReviews": [
         {
-          "name": "Nguyễn Như Duy",
-          "avatar": "https://avatar.momocdn.net/avatar/93cb/9d63ac44154b4011fa727b1288beb1d046ef93ace1d97f49fe1624f5ab3d.png",
+          "name": "Bùi Phương Gia Bảo",
+          "avatar": "https://avatar.momocdn.net/avatar/c410/aabdbd5b32b55cbcd8038de1c7815d9abf9cf31fd6283b38ec9e8588bae3.png",
           "point": 10,
-          "desc": "Nổ rồi nè",
-          "tags": [
-            "Siêu phẩm"
-          ],
-          "images": [
-            "https://attachment.momocdn.net/social/54828347_1797707334_35c9a33f928f47c281988e5a45bdb886.jpg"
-          ],
-          "createdTime": "2026-12-20 02:08:58"
-        },
-        {
-          "name": "Hoàng Đức Tài",
-          "avatar": "https://avatar.momocdn.net/avatar/274e/ba27d6f581366ae88301fdb48283d542a081f0b36eb1a717ae5098ebfe8b.png",
-          "point": 10,
-          "desc": "Ghê êm phết mỗi tội màn hình có 2 khoảng đen",
-          "tags": [
-            "Hài lòng"
-          ],
-          "images": [
-            "https://attachment.momocdn.net/social/33764078_1797706518_8d1a35a249744494a26d1682378732e5.jpg"
-          ],
-          "createdTime": "2026-12-20 01:55:21"
-        },
-        {
-          "name": "Hoàng Mạnh Long",
-          "avatar": "https://avatar.momocdn.net/avatar/d503/2f2f108cb4cc32558fb25cb9c3f2342cb321355cc39522e34460b2ab3724.png",
-          "point": 10,
-          "desc": "Đại cảnh đa vũ trụ đã mắt, âm thanh rạp phê, RDJ đóng Doom tạo áp lực khá cuốn. Trừ 2 điểm vì ôm nhiều tuyến nên nhịp hơi gấp và cảm giác còn chừa nhiều cho phần sau",
+          "desc": "hay",
           "tags": [
             "Tuyệt vời",
+            "Hài hước",
             "Hài lòng",
+            "Cảm động"
+          ],
+          "images": [
+            "https://attachment.momocdn.net/social/40680637_1797787997_9d4adfd855b343d99087d0ba0d23a6b1.jpg",
+            "https://attachment.momocdn.net/social/40680637_1797787997_140d79abfc9741e3a86fa95339a09e9a.jpg",
+            "https://attachment.momocdn.net/social/40680637_1797787997_c8578895cde3445197fd9e6149ad5f94.jpg",
+            "https://attachment.momocdn.net/social/40680637_1797787997_3ad9829a0d9c4bccadfebd649698a0d9.jpg"
+          ],
+          "createdTime": "2026-12-21 00:33:22"
+        },
+        {
+          "name": "Lê Hồ Như Ý",
+          "avatar": "https://avatar.momocdn.net/avatar/16c2/cdc3a53a0b99c429d7710840a45b3e6d01d450e196cc3e8e340d36e9af59.png",
+          "point": 10,
+          "desc": "thật sự rất đáng để xem 1 lần nha. công nhận phần này kh đánh đấm nhiều, như cú nào đánh cũng chất lượng. khá ấn tượng với lần xuất hiện này của sangchi. hứa là cái kết sẽ rất bất ngờ.",
+          "tags": [
             "Ý nghĩa",
+            "Khóc trôi rạp",
+            "Giải trí",
             "Đáng xem"
           ],
           "images": [
-            "https://attachment.momocdn.net/social/45227801_1797706154_cfed58ed820041529dd638fa0bf3a047.jpg"
+            "https://attachment.momocdn.net/social/77052936_1797787701_af18f5e8ab2f4c25a06d904e547b95e8.jpg"
           ],
-          "createdTime": "2026-12-20 01:49:16"
+          "createdTime": "2026-12-21 00:28:25"
+        },
+        {
+          "name": "Nguyễn Bình Minh",
+          "avatar": "https://avatar.momocdn.net/avatar/c9da/b4ecad3e03e5dc23e523e077c8433607d1f4a18ab197b7fed309d5cc1ba0.png",
+          "point": 8,
+          "desc": "Khóc. Nhưng mà rất nhiều sạn. Mà nói chung là vũ trụ điện ảnh và thế giới Marvel xây dựng bao nhiêu năm nay coi như bỏ hết vì không còn gì.",
+          "tags": [
+            "Mãn nhãn",
+            "Hồi hộp",
+            "Gay cấn",
+            "Kịch tính"
+          ],
+          "images": [
+            "https://attachment.momocdn.net/social/59943828_1797787090_5969f2e774dc4134a266b884bc2ef5d2.jpg",
+            "https://attachment.momocdn.net/social/59943828_1797787090_f7a7672775b44c9cbbb0d981ee8f51eb.jpg",
+            "https://attachment.momocdn.net/social/59943828_1797787090_f91855d693a7450d92b398cd5ed4a456.jpg"
+          ],
+          "createdTime": "2026-12-21 00:18:15"
         }
       ],
       "synopsis": "Avengers: Doomsday theo chân những người hùng được yêu mến đến từ ba vũ trụ khác nhau, khi họ bị cuốn vào một hành trình va chạm sinh tử và phải đối mặt với một mối đe dọa mang tính sống còn chưa từng có trong lịch sử.",
@@ -77,54 +88,53 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "https://cinema.momocdn.net/video/2763764922982665-tldun3.mp4",
       "ratingPoint": 9.3,
-      "ratingTotal": 560,
+      "ratingTotal": 728,
       "momoReviews": [
         {
-          "name": "Dương Văn Huy",
-          "avatar": "https://avatar.momocdn.net/avatar/38a1/74476826c48866f06abade29b25c19e9972a37a1c6c897e2233094725a96.png",
-          "point": 9,
-          "desc": "Phim hay, kỉ xảo tốt, nội dung ý nghĩa cũng diễn tả rõ giải thích vì sao paul chọn con đường đó là vì muốn bảo vệ tình yêu, nhưng khi tình yêu mất rồi thì cũng là lúc anh tự chấm dứt... nhiều khi mình muốn kết nó có hậu chút nhưng vì nam chính ( theo như đoạn đối thoại là đã sát hại mấy chục tỷ người trong 19 năm nắm quyền ) nên quá khó để a quay đầu",
+          "name": "Vì Thị Hương",
+          "avatar": "",
+          "point": 10,
+          "desc": "Kết buồn quá, phần này làm tốt về tình yêu của paul và sự liểu lầm của người yêu ảnh",
           "tags": [
+            "Cảm động"
+          ],
+          "images": [
+            "https://attachment.momocdn.net/social/101690786_1797788810_2ed1fb78260540d585da91c9a9fb222d.jpg"
+          ],
+          "createdTime": "2026-12-21 00:46:54"
+        },
+        {
+          "name": "Đỗ Thị Phương Thảo",
+          "avatar": "https://avatar.momocdn.net/avatar/abe4/c5cc2459f865854e401034e4ba2b4b5a69483f9a78712bc66ba885786166.png",
+          "point": 10,
+          "desc": "Hầu như mình không review phim sau khi xem, nhưng phải nói Dune part 3 chính là TUYỆT TÁC. Có thể xem đi xem lại suốt tháng này được luôn \n#dune #dunepart3",
+          "tags": [
+            "Tuyệt vời",
             "Hài lòng",
-            "Tuyệt vời",
             "Ý nghĩa",
-            "Siêu phẩm"
+            "Đáng xem"
           ],
           "images": [
-            "https://attachment.momocdn.net/social/72738804_1797707198_d42dbfbafa5e4a449013c1e739bb416d.jpg",
-            "https://attachment.momocdn.net/social/72738804_1797707198_c39038a1b2de478bae8b3db18f3a2aba.jpg"
+            "https://attachment.momocdn.net/social/40404996_1797787696_f3190a4aa58a40e6a001c3890b3d7e2f.jpg",
+            "https://attachment.momocdn.net/social/40404996_1797787696_7c7455e1f0944f4c9a6fe27c9e1d1eab.jpg",
+            "https://attachment.momocdn.net/social/40404996_1797787696_53ccf5d3e1e54bf79c995dc86c5baf99.jpg"
           ],
-          "createdTime": "2026-12-20 02:06:42"
+          "createdTime": "2026-12-21 00:28:21"
         },
         {
-          "name": "Lê Anh Kiệt",
-          "avatar": "https://avatar.momocdn.net/avatar/2f66/55895449b63be81b71725b91a8f5207a47e1a2af76872bd256e568f6f89d.png",
-          "point": 10,
-          "desc": "Khá ưng phần này lúc đầu chưa nhớ lắm nhưng về sau oke",
-          "tags": [
-            "Tuyệt vời"
-          ],
-          "images": [
-            "https://attachment.momocdn.net/social/39991207_1797700675_3c26bf3e973d4aa8b91b21eba45395e4.jpg",
-            "https://attachment.momocdn.net/social/39991207_1797700675_eb47401f063d46daa93322f2421bf5d0.jpg"
-          ],
-          "createdTime": "2026-12-20 00:17:59"
-        },
-        {
-          "name": "Đỗ Hoàng Bảo Anh",
-          "avatar": "https://avatar.momocdn.net/avatar/73f9/407899444da165b7f4bca863970f4c6d5c0872fdd225447d1b4c95961d16.png",
-          "point": 10,
-          "desc": "kết thúc khá ổn cho 1 trilogy đỉnh cao. Điểm mạnh vẫn là hình ảnh và âm thanh như các phần trước. (riêng về mảng này p2 vẫn là tốt nhất nhưng nếu p2 là A+ thì p3 sẽ là A-)\nP3 rất ấn tượng vai Alia và Scytale, khá thú vị nha. Paul thì xứng danh người đàn ông khổ nhất năm. Mong đợi của mình vẫn muốn Denis khai thác thêm tuyến nv xíu nữa đặc biệt là develop giữa Hayt với 2ae thì chắc sẽ hay hơn. \nChung quy thì vẫn rất đáng xem, ai theo dõi 2 phần trước thì càng phải đi xem nhé nhưng không nên kỳ vọng đỉnh cao như p2 vì p3 là end rồi.\nAi chưa xem thì bắt buộc phải tìm hiểu trước nha chứ kh phí tiề",
+          "name": "Đoàn Ngô Thảo Anh",
+          "avatar": "https://avatar.momocdn.net/avatar/c798/8766b1348c003217b36902df5477b733193d108834c16068960d80b90d01.png",
+          "point": 9,
+          "desc": "Thực sự là mãn nhãn, âm thanh không có j để chê. Sẽ không spoil nhưng mà plot đối vs mình là hay. Chìm đắm trong thế giới mà đạo diễn tạo ra",
           "tags": [
             "Tuyệt vời",
-            "Cảm động",
-            "Đáng xem",
-            "Siêu phẩm"
+            "Hài lòng",
+            "Đáng xem"
           ],
           "images": [
-            "https://attachment.momocdn.net/social/88151467_1797698856_38820f0861604a928f2263e971ee0742.jpg"
+            "https://attachment.momocdn.net/social/44040456_1797782205_17852a3e32ca4590ab0f8e62aa2e6ee8.jpg"
           ],
-          "createdTime": "2026-12-19 23:47:39"
+          "createdTime": "2026-12-20 22:56:48"
         }
       ],
       "synopsis": "Dune: Hành Tinh Cát - Phần Ba lấy bối cảnh gần hai thập kỷ sau khi Paul Atreides nắm quyền kiểm soát Đế chế. Giờ đây, khi đã trở thành một Hoàng đế tàn nhẫn, Paul phải đối mặt với những hậu quả từ chính sự cai trị của mình. Những đồng minh cũ trở lại, những mỗi đe dọa mới trỗi dậy, và cả sự phản bội luôn lẩn khuất trong bóng tối. Bị ám ảnh bởi viễn cảnh Đế chế sụp đổ cùng sự trở lại của một người anh từng yêu thương, Paul bị cuốn vào một âm mưu hủy diệt - mà trung tâm của bí mật ấy lại chính là Chani. Cuộc nổi dậy dần nhen nhóm, những kẻ thù ngày một áp sát. Chính lúc này đây, Paul sẽ phải đối diện với cái giá thực sự của quyền lực, đánh đổi bằng định mệnh của những người quan trọng nhất cuộc đời anh.",
@@ -143,7 +153,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=IoSVLudleHI",
       "autoplayTrailer": "https://cinema.momocdn.net/video/8553045423067441-HUY%E1%BA%BET%20TH%E1%BB%90NG%20%EF%BD%9C%20TRAILER%20CH%C3%8DNH%20TH%E1%BB%A8C%20%EF%BD%9C%20DKKC%EF%BC%9A%2025.12.2026.mp4",
       "ratingPoint": 9,
-      "ratingTotal": 30,
+      "ratingTotal": 24,
       "momoReviews": [],
       "synopsis": "Huyết Thống là một bản “tụng kinh hòa tấu” xoay quanh Tâm (Quách Ngọc Ngoan) và Liêm (Quang Tuấn) trong hành trình trục vong, cứu lấy một bé gái. Tâm là một bác sĩ thành đạt, đặt trọn niềm tin vào sức mạnh của y học; trong khi Liêm là một thầy pháp tin vào luật nhân quả. Hai người đàn ông với niềm tin và phương thức đối lập cùng hướng đến một mục tiêu: bảo vệ đứa trẻ vô tội.\nThế nhưng, “nợ máu phải trả bằng máu”. Nghiệp báo chưa dứt đã đánh thức một oán linh cực kỳ nguy hiểm trở lại dương thế, mở màn cho cuộc đối đầu kinh hoàng giữa y học và tâm linh trên màn ảnh.",
       "openingDate": "2026-12-25",
@@ -160,56 +170,54 @@
       "bannerUrl": "https://cinema.momocdn.net/img/7325536535361559-Still%202026-08-14%20011205_2.1.6.jpg?size=M",
       "trailerUrl": "https://www.youtube.com/watch?v=nHnI7dL57Nc",
       "autoplayTrailer": "https://cinema.momocdn.net/video/110252228795450510-redcarpet.mp4",
-      "ratingPoint": 8,
-      "ratingTotal": 4206,
+      "ratingPoint": 7.9,
+      "ratingTotal": 4307,
       "momoReviews": [
         {
-          "name": "Lê Thị Bích Ngọc",
-          "avatar": "",
-          "point": 9,
-          "desc": "phim khá oki nha hay đáng xem nhoa heheee hơi có chút rợn ngừi",
+          "name": "Lưu Phạm Quỳnh Anh",
+          "avatar": "https://avatar.momocdn.net/avatar/52cb/4b877b1584052d8ccd342471f5de7ebcabdc9f0a589fdbaae1a131c75111.png",
+          "point": 10,
+          "desc": "REVIEW PHIM: CON MẮT THỨ 3\nThể loại: Kinh dị, tâm linh, giật gân.\nNội dung: Phim khai thác câu chuyện về thế giới tâm linh, những hiện tượng kỳ bí và khả năng nhìn thấy những điều mà người bình thường không thể nhìn thấy. Càng đi sâu vào câu chuyện, những bí mật đáng sợ dần được hé lộ, tạo nên nhiều tình huống bất ngờ.\nCốt truyện: Có sự kết hợp giữa yếu tố kinh dị và bí ẩn, dẫn dắt người xem qua nhiều tình tiết hồi hộp. Một số chi tiết được xây dựng nhằm đánh lạc hướng và tạo bất ngờ.\nDiễn xuất: Các diễn viên thể hiện khá tốt cảm xúc sợ hãi, hoang mang và căng thẳng, góp phần tạo nên bầu không",
           "tags": [
-            "Tuyệt vời",
+            "Siêu phẩm",
             "Hài lòng",
+            "Tuyệt vời",
             "Đáng xem"
           ],
           "images": [
-            "https://attachment.momocdn.net/social/115989035_1797695405_8026f2a879584657b6fd5138a3e51e7c.jpg"
+            "https://attachment.momocdn.net/social/107037981_1797786398_ee4f0658a52047b2bade139f36bcad0b.jpg",
+            "https://attachment.momocdn.net/social/107037981_1797786398_88148759b49a4335ad6a14f02b21451b.jpg"
           ],
-          "createdTime": "2026-12-19 22:50:08"
+          "createdTime": "2026-12-21 00:06:43"
         },
         {
-          "name": "Lê Kim Mỹ",
-          "avatar": "https://avatar.momocdn.net/avatar/f1f1/7fc4f3f9f41b1f34cde0d36d26230341a6f1d583b29dbcac2061d8257c39.png",
+          "name": "Đặng Thị Thu Thủy",
+          "avatar": "https://avatar.momocdn.net/avatar/e55c/056899baac699e2e31cf2c0aaad4f7a2add4d6c65bb346bfbc71056de09f.png",
+          "point": 10,
+          "desc": "Hay có mấy đoạn cảm động",
+          "tags": [
+            "Cảm động"
+          ],
+          "images": [
+            "https://attachment.momocdn.net/social/87868217_1797762053_ce7c26f759774dcea279e2bf8e287b8d.jpg"
+          ],
+          "createdTime": "2026-12-20 17:20:58"
+        },
+        {
+          "name": "Trần Ngọc Minh",
+          "avatar": "",
           "point": 1,
-          "desc": "Dở ẹt",
+          "desc": "Phim tệ ghê á:)ma khen như thật!Toàn cố tình chèn âm thanh giật vào để hù?lúc kinh dị chèn vào nh thì th đi chiếu cái cảnh bình mình cx giật la s v tr???Biên kịch dc cái kịch bản nhảm:)chả có chiều sâu còn chèn âm thanh vô tội vậ=))lời thoại cx nhảm",
           "tags": [
             "Nhạt",
-            "Khó hiểu",
             "Thất vọng",
-            "Buồn ngủ"
+            "Phí tiền",
+            "Thiếu chiều sâu"
           ],
           "images": [
-            "https://attachment.momocdn.net/social/86890029_1797687266_4838190f85c143f39df6f66ac604d5a5.jpg",
-            "https://attachment.momocdn.net/social/86890029_1797687267_a79d530ae396414b907a3cf21fce8ea8.jpg"
+            "https://attachment.momocdn.net/social/87738169_1797740424_a7cc12746b894bfa8f413ba24e4e95b7.jpg"
           ],
-          "createdTime": "2026-12-19 20:34:29"
-        },
-        {
-          "name": "Quách Thị Hương Huyền",
-          "avatar": "https://avatar.momocdn.net/avatar/514c/040e52cea5703da7f8d98ecbc7281f2b8d3df681be98929ddf1e7d64bdee.png",
-          "point": 10,
-          "desc": "Phim nhân văn, nhân vật làm tròn vai. Không quá kinh dị nhưng mạch phim logic, liên kết",
-          "tags": [
-            "Cảm động",
-            "Hài lòng",
-            "Ý nghĩa",
-            "Đáng xem"
-          ],
-          "images": [
-            "https://attachment.momocdn.net/social/39299928_1797678501_e8f9fe735ebf44239cda3ae426eb3979.jpg"
-          ],
-          "createdTime": "2026-12-19 18:08:24"
+          "createdTime": "2026-12-20 11:20:28"
         }
       ],
       "synopsis": "Một người dẫn podcast tâm linh nhận ra cô đang gián tiếp truyền cảm hứng cho tên đồ tể cuồng tín mang dấu ấn “con mắt thứ ba”. Tai ương bắt nguồn từ khi cô kể những câu chuyện của một người bạn có khả năng nhìn thấy và giúp đỡ được hồn ma.",
@@ -228,8 +236,22 @@
       "trailerUrl": "https://www.youtube.com/watch?v=4rTkZ9HYSA8",
       "autoplayTrailer": "https://cinema.momocdn.net/video/1189397709700742-memininin.mp4",
       "ratingPoint": 8.4,
-      "ratingTotal": 4345,
+      "ratingTotal": 4393,
       "momoReviews": [
+        {
+          "name": "Huỳnh Thanh Nhã",
+          "avatar": "",
+          "point": 8,
+          "desc": "Diễn xuất khác tốt. Đặt biệt ấn tượng với Mẹ Mìn và mẹ Hiếu",
+          "tags": [
+            "Đáng tiền",
+            "Kịch tính"
+          ],
+          "images": [
+            "https://attachment.momocdn.net/social/335562660_1797766830_db41a02ee2ac49349b7d9089c3eb83e4.jpg"
+          ],
+          "createdTime": "2026-12-20 18:40:34"
+        },
         {
           "name": "Đoàn Thị Khánh Linh",
           "avatar": "https://avatar.momocdn.net/avatar/cc61/861160ddc8791047a5e0cd3055e7a4bad765162dbb87df3d596495cb2794.png",
@@ -263,22 +285,6 @@
             "https://attachment.momocdn.net/social/170423621_1797603608_3ab5cac997364679ad2f6b4b416f7c03.jpg"
           ],
           "createdTime": "2026-12-18 21:20:14"
-        },
-        {
-          "name": "Nguyễn Văn Nhật",
-          "avatar": "https://avatar.momocdn.net/avatar/ad6b/85e052582f428a4ee27889efe42130f6659787f2c60ae1cf0a67fdc84f82.png",
-          "point": 8,
-          "desc": "Phim hay, giàu cảm xúc, có chút kinh dị nhưng không quá nặng. Đằng sau những điều ước là những số phận đau khổ, bi thương. Đôi khi ta có cơ hội thay đổi cuộc đời, nhưng lòng tham và bản tính con người lại khiến mọi thứ chẳng thể đổi thay. Mỗi người một số phận, mỗi người một lựa chọn. Một bộ phim đáng xem và đáng suy ngẫm! ❤️",
-          "tags": [
-            "Đáng suy ngẫm",
-            "Kịch tính",
-            "Mãn nhãn",
-            "Hay"
-          ],
-          "images": [
-            "https://attachment.momocdn.net/social/358750974_1797564918_62e591519d23412eaeefcdfa782026a0.jpg"
-          ],
-          "createdTime": "2026-12-18 10:35:23"
         }
       ],
       "synopsis": "MẸ MÌN – một nhân vật bí ẩn – có khả năng ban phát điều ước cho mọi người, nhưng điều ước nào cũng sẽ đi kèm điều kiện của nó.",
@@ -296,9 +302,22 @@
       "bannerUrl": "https://cinema.momocdn.net/img/2694034375756085-bc3t1.jpg?size=M",
       "trailerUrl": "https://www.youtube.com/watch?v=R5t_0rwVWKs",
       "autoplayTrailer": "https://cinema.momocdn.net/video/2693043910246846-batcabatay.mp4",
-      "ratingPoint": 8.6,
-      "ratingTotal": 989,
+      "ratingPoint": 8.5,
+      "ratingTotal": 1003,
       "momoReviews": [
+        {
+          "name": "Đinh Thị Thanh Thanh Tuyết",
+          "avatar": "https://avatar.momocdn.net/avatar/761d/59e032d33f0a89bf11cb26cf9fb6ac1f83e01a82575f88cabfb34db7dea9.png",
+          "point": 10,
+          "desc": "Phim hay hài hước mọi người nên xem ạ",
+          "tags": [
+            "Tuyệt vời"
+          ],
+          "images": [
+            "https://attachment.momocdn.net/social/69459296_1797773448_fb0d238424bf4f1b81b141e7972bb21c.jpg"
+          ],
+          "createdTime": "2026-12-20 20:30:51"
+        },
         {
           "name": "Trần Ngân An",
           "avatar": "",
@@ -325,25 +344,6 @@
             "https://attachment.momocdn.net/social/82152278_1797481745_470d79b6d934415b9b2d0cb7ab9f722a.jpg"
           ],
           "createdTime": "2026-12-17 11:29:09"
-        },
-        {
-          "name": "Đinh Nguyễn Phương Anh",
-          "avatar": "https://avatar.momocdn.net/avatar/a215/47ba71452718a2ecf0a32cdbd73b8fb744794e2a22ca91a8299d712ec3c2.png",
-          "point": 10,
-          "desc": "Bộ phim dễ thương và đầy hài hước, mang đến cho người xem nhiều cung bậc cảm xúc khác nhau. Kịch bản độc lạ và diễn viên vô cùng chuyên nghiệp, khiến cho khán giả đi từ bất ngờ này đến bất ngờ khác.",
-          "tags": [
-            "Ý nghĩa",
-            "Hài lòng",
-            "Hài hước",
-            "Cười banh rạp"
-          ],
-          "images": [
-            "https://attachment.momocdn.net/social/84885009_1797469713_4d6c5c053a7642c9a7fd427047b50336.jpg",
-            "https://attachment.momocdn.net/social/84885009_1797469714_689859159484418c8f4f415134f1477c.jpg",
-            "https://attachment.momocdn.net/social/84885009_1797469714_5f4c37c1e3e64096aebf16dc38a5ebad.jpg",
-            "https://attachment.momocdn.net/social/84885009_1797469714_52130354bea74d138485f38c37cd551d.jpg"
-          ],
-          "createdTime": "2026-12-17 08:08:39"
         }
       ],
       "synopsis": "Trong BẮT CÁ BA TAY, sau một lần cầu duyên, Yên (Thúy Ngân) bất ngờ chứng kiến cả ba người yêu cũ là Tùng (Steven Nguyễn), Phong (Ngô Kiến Huy) và Minh (Otis) đồng loạt muốn nối lại tình xưa. Đứng trước ba chàng trai với ba tính cách và ba màu sắc tình yêu khác biệt, Yên quyết định cho cả ba cơ hội cùng lúc. Nhưng khi những cuộc hẹn chồng chéo và bí mật dần có nguy cơ bị phanh phui, liệu cô nàng có thể tìm được tình yêu đích thực hay sẽ nhận về một cú \"nghiệp quật\" nhớ đời?",
@@ -362,53 +362,56 @@
       "trailerUrl": "https://www.youtube.com/watch?v=rG3MuGSBY5k",
       "autoplayTrailer": "https://cinema.momocdn.net/video/3867373104983363-tghp.mp4",
       "ratingPoint": 9.6,
-      "ratingTotal": 12722,
+      "ratingTotal": 12776,
       "momoReviews": [
         {
-          "name": "Đặng Ngọc Minh Châu",
-          "avatar": "https://avatar.momocdn.net/avatar/f74d/40fe97802cb54bc87e89780c1a1fb45c828d1a9608efef1d1e7de940dea7.png",
+          "name": "Lưu Phạm Quỳnh Anh",
+          "avatar": "https://avatar.momocdn.net/avatar/52cb/4b877b1584052d8ccd342471f5de7ebcabdc9f0a589fdbaae1a131c75111.png",
           "point": 10,
-          "desc": "Mãi đỉnh",
+          "desc": "REVIEW PHIM: TRẠI GIAM HẠNH PHÚC\nThể loại: Tâm lý, hài hước, chính kịch.\nNội dung: Bộ phim khai thác cuộc sống trong môi trường trại giam, nơi những con người với hoàn cảnh, tính cách và số phận khác nhau cùng phải đối mặt với những thử thách trong cuộc sống.\nCốt truyện: Phim mang đến nhiều tình huống vừa hài hước vừa cảm động, đan xen những câu chuyện về tình người, sự tha thứ và cơ hội làm lại cuộc đời.\nThông điệp: Không ai hoàn toàn mất đi cơ hội thay đổi. Dù từng mắc sai lầm, mỗi người vẫn xứng đáng có cơ hội sửa chữa và tìm kiếm hạnh phúc.\nDiễn xuất: Các nhân vật góp phần tạo nên màu sắc ",
           "tags": [
-            "Hài lòng",
-            "Tuyệt vời",
-            "Cảm động",
+            "Ý nghĩa",
+            "Đáng xem",
+            "Cười banh rạp",
             "Khóc trôi rạp"
           ],
           "images": [
-            "https://attachment.momocdn.net/social/65110748_1797692552_2bafac441cd643dbbf65351aa93a9683.jpg"
+            "https://attachment.momocdn.net/social/107037981_1797786558_d1393845f2dd436b867451571686eea6.jpg",
+            "https://attachment.momocdn.net/social/107037981_1797786558_d33b3a51a99c414ba71608d3c47717a8.jpg"
           ],
-          "createdTime": "2026-12-19 22:02:35"
+          "createdTime": "2026-12-21 00:09:23"
         },
         {
-          "name": "Phan Thị Thanh Tuyền",
-          "avatar": "https://avatar.momocdn.net/avatar/31a3/693c31f09664477fc5383327188cf39d4e72fc42c6d801e023d811a4053d.png",
-          "point": 10,
-          "desc": "Bộ phim rất hay và ý nghĩa cacs diễn viên đong tuyệt vời hài hước cảm động lân đàu xem phim này rất là cảm xúc vừa khoc vừa cười nua mong sắp tới sẽ ra nhìu hơn",
-          "tags": [
-            "Hài lòng",
-            "Cảm động",
-            "Hài hước"
-          ],
-          "images": [
-            "https://attachment.momocdn.net/social/85924471_1797663274_0b9fa08765a240d88bf92363930b00cb.jpg"
-          ],
-          "createdTime": "2026-12-19 13:54:37"
-        },
-        {
-          "name": "Nguyễn Hoàng Lộc Khương",
+          "name": "Khổng Duy Hân",
           "avatar": "",
           "point": 10,
-          "desc": "Phim hay, khai thác đầy đủ khía cạnh cảm xúc nhân vật, ban đầu nghỉ cái kết không có hậu, nhưng đó lại là cái kết ít nguời nghĩ ra. Mọi tình tiết đều đắt giá và mang lại giá trị về mặt tinh thần.",
+          "desc": "HAY, RẤT HAY, CỰC KÌ HAY 🙌 \n\ncoi vừa khóc vừa cười từ đầu tới cuối \n\nthầy Phúc Phật sống tạ thế, bực ảnh vì quá nhân hậu 🙂‍↕️ \n\ncán bộ Tú SIÊU ĐẸP TRAI, cục đá ngoài lạnh trong nóng của e 🫶\n\nbé Sally xinh gái, dễ thương, 2 ae ẻm hùa nhau làm t khóc \n\nF6 lúc đầu hổ báo z thui chứ lúc sau thương Phúc lắmm\n\ngặp Long Đầu Bò ngoài đời chắc quấn trong đài, gặp LTT thì được\n\nđặc biệt thầy Phúc và cán bộ Tú rất g@y ( đi coi lần 2 vì 2 ảnh )\n\nsau khi coi xong thì cảm thấy rất rẤt rẤT RẤT CAY VÌ BỎ LỠ CINETOUR 😭",
           "tags": [
-            "Cảm động",
-            "Đáng xem",
-            "Siêu phẩm"
+            "Tuyệt vời",
+            "Ý nghĩa",
+            "Giải trí",
+            "Hài lòng"
           ],
           "images": [
-            "https://attachment.momocdn.net/social/10057971_1797617560_b2972bd30d584382ad833968ac04c25e.jpg"
+            "https://attachment.momocdn.net/social/359622317_1797773779_3b735f49f899476fb133489168b29075.jpg"
           ],
-          "createdTime": "2026-12-19 01:12:44"
+          "createdTime": "2026-12-20 20:36:23"
+        },
+        {
+          "name": "Đinh Thị Thanh Thanh Tuyết",
+          "avatar": "https://avatar.momocdn.net/avatar/761d/59e032d33f0a89bf11cb26cf9fb6ac1f83e01a82575f88cabfb34db7dea9.png",
+          "point": 10,
+          "desc": "Phim hay lắm các tình yêuu ơi",
+          "tags": [
+            "Tuyệt vời",
+            "Cảm động",
+            "Hài hước",
+            "Ý nghĩa"
+          ],
+          "images": [
+            "https://attachment.momocdn.net/social/69459296_1797773563_a3f33b672e0349fba70a896932303390.jpg"
+          ],
+          "createdTime": "2026-12-20 20:32:47"
         }
       ],
       "synopsis": "Phúc (Tuấn Trần) vốn là một thầy giáo hiền lành, nhưng phải ngồi tù sau khi gây ra án mạng để bảo vệ em gái mình (Sally Hồng Anh). Trong trại giam, lòng tốt của Phúc dần cảm hóa các bạn tù và cả Tú (Ma Ran Đô), người quản giáo luôn làm đúng nguyên tắc. Trong khi em gái Phúc phải một mình đối mặt với khó khăn ở bên ngoài, Long (Lương Thế Thành), một phạm nhân sừng sỏ, vẫn nuôi ý định trả thù anh.",
@@ -427,8 +430,23 @@
       "trailerUrl": "https://www.youtube.com/watch?v=r6T8UmD3Yrs",
       "autoplayTrailer": "https://cinema.momocdn.net/video/7408545303159908-kngs.mp4",
       "ratingPoint": 9,
-      "ratingTotal": 235,
+      "ratingTotal": 254,
       "momoReviews": [
+        {
+          "name": "Nguyễn Hữu Lộc",
+          "avatar": "https://avatar.momocdn.net/avatar/e81d/a64d0c5a8aca100185cbe98c0bfe27d5f43a0c83cecff003a1aec17d4d2f.png",
+          "point": 8,
+          "desc": "Phim ổn, dành cho những người muốn tìm hiểu về nguồn gốc của Chúa Jesus",
+          "tags": [
+            "Ý nghĩa",
+            "Đáng suy ngẫm"
+          ],
+          "images": [
+            "https://attachment.momocdn.net/social/25655760_1797732627_56bb9775039448b09d8b159f6e3fcbfc.jpg",
+            "https://attachment.momocdn.net/social/25655760_1797732628_ef20a9df851346ada3d9e04f1dcdec31.jpg"
+          ],
+          "createdTime": "2026-12-20 09:10:31"
+        },
         {
           "name": "Đinh Thị Thúy",
           "avatar": "",
@@ -459,23 +477,6 @@
             "https://attachment.momocdn.net/social/48996154_1797490186_cf5791e32c394bfbb8858658fc2eb03b.jpg"
           ],
           "createdTime": "2026-12-17 13:49:51"
-        },
-        {
-          "name": "Nguyễn Ngọc Hưng",
-          "avatar": "https://avatar.momocdn.net/avatar/62c4/fd2c9e7fb4413a5a2394cb584f9d5148225921eafcc0a308f7ee3b18b3e6.png",
-          "point": 9,
-          "desc": "Một bộ phim về chúa Jesus sinh ra đời. Mình là người công giáo nhưng thấy nhịp độ của phim khá là nhanh, mình không biết thế nào nhưng mình nghĩ người ngoài đạo xem sẽ thấy hơi khó hiểu. Về bối cảnh cũng như là nhân vật diễn thì không có gì phải bàn . Recommend cho mọi người tới rạp cùng trải nghiệm nha, đặc biệt là người công giáo hay những người muốn tìm hiểu về đạo công giáo🥰🫰￼",
-          "tags": [
-            "Tuyệt vời",
-            "Hài lòng",
-            "Ý nghĩa",
-            "Đáng xem"
-          ],
-          "images": [
-            "https://attachment.momocdn.net/social/80473803_1797309728_b1ded0161ac34eeab0107fef298bca29.jpg",
-            "https://attachment.momocdn.net/social/80473803_1797309728_b1a79bee59654896b63422c7e43100c9.jpg"
-          ],
-          "createdTime": "2026-12-15 11:42:15"
         }
       ],
       "synopsis": "Khởi Nguyên Giáng Sinh theo chân hành trình sinh tử của bà Ma-ri-a và ông Giu-se khi phải chạy trốn khỏi cuộc truy sát tàn bạo của vua Hê-rô-đê - kẻ ra lệnh truy sát những trẻ thơ vô tội tại Bê-lem nhằm ngăn chặn sự xuất hiện của vị vua đã được tiên tri. Trước hiểm họa cận kề đang đe dọa Hài Nhi Giê-su, đôi vợ chồng trẻ buộc phải vượt qua hành trình đầy hiểm nguy, nơi đức tin, lòng can đảm và tình yêu thương bị thử thách đến tận cùng. Đón xem Khởi Nguyên Giáng Sinh tại rạp để trải nghiệm câu chuyện sử thi bi tráng đầy kịch tính về sự ra đời của Đấng Cứu Độ và hành trình bảo vệ hy vọng giữa bóng tối tàn khốc.",
@@ -493,8 +494,8 @@
       "bannerUrl": "https://image-fworker.momocdn.net/momo-external/e9eff7bd5f0e3aba1922a4715068b8b4870fc9940c9f2bb3dd673d90270130e2?size=M",
       "trailerUrl": "https://www.youtube.com/watch?v=wAnLqwMYRrw",
       "autoplayTrailer": "https://cinema.momocdn.net/video/7511407805533823-nmn.mp4",
-      "ratingPoint": 5.9,
-      "ratingTotal": 13,
+      "ratingPoint": 6.2,
+      "ratingTotal": 14,
       "momoReviews": [
         {
           "name": "Bùi Ngọc Khánh Trân",
@@ -544,7 +545,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=mbUIutlu4NI",
       "autoplayTrailer": "https://cinema.momocdn.net/video/7514887626800787-pvbtv.mp4",
       "ratingPoint": 8,
-      "ratingTotal": 161,
+      "ratingTotal": 162,
       "momoReviews": [
         {
           "name": "Đoàn Thị Mộng Quỳnh",
@@ -611,7 +612,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=a9DB_aUMzME",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 25,
+      "ratingTotal": 39,
       "momoReviews": [],
       "synopsis": "Dịp lễ này, Red sẽ phải đối đầu với thử thách nhọc nhằn nhất đời mình: vừa học cách làm cha, vừa giải cứu thế giới!",
       "openingDate": "2027-01-01",
@@ -629,7 +630,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=jAl5HU0msis",
       "autoplayTrailer": "https://cinema.momocdn.net/video/2697218376340394-LOOK%20BACK.mp4",
       "ratingPoint": 9.6,
-      "ratingTotal": 217,
+      "ratingTotal": 221,
       "momoReviews": [
         {
           "name": "Nguyễn Song Ý Như",
@@ -696,8 +697,8 @@
       "bannerUrl": "https://image-fworker.momocdn.net/momo-external/e77b743118cff05414cfb8b8878346a0beb57d95e327e494e9daeae0e7bfca59?size=M",
       "trailerUrl": "https://www.youtube.com/watch?v=WEFFR5B5FsU",
       "autoplayTrailer": "https://cinema.momocdn.net/video/2698057805721863-youlikeastad.mp4",
-      "ratingPoint": 9.4,
-      "ratingTotal": 217,
+      "ratingPoint": 9.3,
+      "ratingTotal": 218,
       "momoReviews": [
         {
           "name": "Phạm Đức Hạnh",
@@ -760,8 +761,8 @@
       "bannerUrl": "https://image-fworker.momocdn.net/momo-external/a924ed44c2aad61f44484a4e7f2669f92ca31178d8b784a5aab052637b0ad282?size=M",
       "trailerUrl": "https://www.youtube.com/watch?v=4Hl6v6j7cVg",
       "autoplayTrailer": "",
-      "ratingPoint": 9.2,
-      "ratingTotal": 19,
+      "ratingPoint": 8.9,
+      "ratingTotal": 21,
       "momoReviews": [
         {
           "name": "Lê Thanh Sơn",
@@ -819,8 +820,8 @@
       "bannerUrl": "https://image-fworker.momocdn.net/momo-external/c7a714b527e0140bce9856b6b118f46db0efb96a236a0364288e3c2a8e3b61a0?size=M",
       "trailerUrl": "https://www.youtube.com/watch?v=iAAtCbIbGfU",
       "autoplayTrailer": "",
-      "ratingPoint": 5.8,
-      "ratingTotal": 68,
+      "ratingPoint": 5.9,
+      "ratingTotal": 69,
       "momoReviews": [
         {
           "name": "Phạm Đình Bảo Khôi",
@@ -885,7 +886,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=dtr5JL1zkiM",
       "autoplayTrailer": "https://cinema.momocdn.net/video/7511925607506671-WILDWOOD.mp4",
       "ratingPoint": 9.6,
-      "ratingTotal": 180,
+      "ratingTotal": 187,
       "momoReviews": [
         {
           "name": "Trịnh Minh Quyên",
@@ -1004,73 +1005,6 @@
       "status": "now"
     },
     {
-      "id": "24191",
-      "title": "Vùng Đất Linh Hồn (Chiếu lại)",
-      "titleEn": "Spirited Away",
-      "genre": "Hoạt Hình, Gia Đình, Giả Tưởng",
-      "duration": 135,
-      "age": "P",
-      "posterUrl": "https://cinema.momocdn.net/convert-webp/img/7407939789109244-1200x1600.jpg?size=SM",
-      "bannerUrl": "https://image.tmdb.org/t/p/w780/m4TUa2ciEWSlk37rOsjiSIvZDXE.jpg",
-      "trailerUrl": "https://www.youtube.com/watch?v=j7_gGYifbiw",
-      "autoplayTrailer": "https://cinema.momocdn.net/video/75937107887627527-spirirted.mp4",
-      "ratingPoint": 9.9,
-      "ratingTotal": 855,
-      "momoReviews": [
-        {
-          "name": "Phùng Thị Bảo Phương",
-          "avatar": "https://avatar.momocdn.net/avatar/3a64/dbec8cf628cff4974f919cbe6bf80b05c15d12bf518e7c317737d38f0868.png",
-          "point": 10,
-          "desc": "Tôi vẫn còn nhớ lần đầu tiên xem Vùng đất linh hồn là lúc tôi mới cấp 2, trên cái tivi vệ tinh ở nhà. Lúc đó tôi chỉ là một cô bé, xem phim chỉ nhìn thấy tình cảm của Haku và Chihiro sao mà đáng yêu quá. \n\nNgày hôm nay xem lại, tôi lại nhìn thấy ở Vùng đất linh hồn một điều mới: một vùng đất dánh cho thần linh, chốn đào nguyên không cho phép con người xâm nhập; những đạo lý đối nhân xử thế như xin chào, cảm ơn, xin lỗi,...; những người lúc ban đầu còn kì thị Chihiro nhưng khi em giải cứu đồng nghiệp họ thì họ lại đứng về phía em; một vô diện trống rỗng như một đứa trẻ, hấp thụ mọi thứ từ tốt đ",
-          "tags": [
-            "Đáng xem",
-            "Siêu phẩm",
-            "Tuyệt vời",
-            "Hài lòng"
-          ],
-          "images": [
-            "https://attachment.momocdn.net/social/u/6bf57ef5c8b6b03656c6a96bd8d25cc08ad5603c5acaa9a285afd811393f5c70/b8154737-f0ac-4625-8f41-6a62b67dc06en6xp4_fs.jpg"
-          ],
-          "createdTime": "2025-01-03 15:18:03"
-        },
-        {
-          "name": "Thái Lan Chi",
-          "avatar": "https://avatar.momocdn.net/avatar/91c0/e748c83b13a041a5e6d42f42543cf6abdef52f585e23c70253b680572ee2.png",
-          "point": 10,
-          "desc": "Chắc cả chục năm rồi mới coi lại phim. Lúc nhỏ coi vì nét vẽ đẹp. Giờ coi lại thấy nghiệm ra nhiều điều hay ho, đáng suy ngẫm. \n- Lòng tham lam vô độ sẽ dẫn ta đến bờ thảm họa. Tham vừa, nhắm nó sẽ là của mình thì được chứ đừng tham quá nhé. Tham thì thâm. Ông bà nói cấm có sai. \n- Nuông chiều con cái sẽ tạo ra đứa con vô dụng. Vừa đủ mãi đỉnh. Cái gì quá cũng không tốt. \n- Ai cũng có mặt tốt mặt xấu. Đừng đánh giá ai qua vẻ ngoài của họ. Vẻ ngoài chẳng nói được gì. \n- Tốt bụng luôn sẽ có mặt hại, nhưng mặt tốt cũng khá nhiều. Vậy nên ta sẽ tốt tùy trường hợp. \nPhim tưởng cho thiếu nhi nhưng n",
-          "tags": [
-            "Tuyệt vời",
-            "Hài lòng",
-            "Cảm động",
-            "Hài hước"
-          ],
-          "images": [
-            "https://attachment.momocdn.net/social/u/3756019028034eae96a1050ef3084a5168734d47605dad9ab332cdf797809e9e/a84dcdf5-ae16-4af0-be7a-5c86b9de9faf84iggdzb.jpg"
-          ],
-          "createdTime": "2025-01-03 11:41:32"
-        },
-        {
-          "name": "Nguyễn Hoàng Minh Trí",
-          "avatar": "https://avatar.momocdn.net/avatar/472b/9aaf6a6ad57150fe32f17b511b1a03ee19136635703da739a502db36add9.png",
-          "point": 10,
-          "desc": "\"Nội dung phim xoay quanh cô bé 10 tuổi Ogino Chihiro (Hiiragi) khi chuyển đến nhà mới thì bị lạc vào thế giới linh hồn của tín ngưỡng dân gian Thần đạo Nhật Bản. Sau khi cha mẹ mình bị phù thủy Yubaba (Natsuki) biến thành heo, Chihiro buộc phải làm việc tại nhà tắm công cộng của Yubaba để tìm cách giải thoát cho cha mẹ và bản thân, đưa họ trở về với thế giới loài người.\" - Wikipedia",
-          "tags": [
-            "Tuyệt vời",
-            "Cảm động",
-            "Ý nghĩa",
-            "Siêu phẩm"
-          ],
-          "images": [
-            "https://attachment.momocdn.net/social/71265321_1797511629_6b26ce58b0d34020b23939a352fc987f.jpg"
-          ],
-          "createdTime": "2026-12-17 19:47:14"
-        }
-      ],
-      "synopsis": "Trên đường chuyển đến ngôi nhà mới ở một thị trấn khác, Chihiro và bố mẹ tình cờ bắt gặp một đường hầm bí ẩn. Họ đi qua đường hầm và đến một vùng đồi cỏ rộng lớn, phía xa là một khu phố mua sắm. Đây là một thế giới mà con người vốn không được phép bước vào. Bố mẹ Chihiro tự ý ăn thức ăn được bày trên quầy hàng và bị biến thành những con heo. Bị bỏ lại một mình, Chihiro buộc phải tuân theo hai điều kiện để có thể sinh tồn: cô phải làm việc cho phù thủy Yubaba và phải từ bỏ tên của mình, đồng nghĩa với việc bị cắt đứt khỏi thế giới loài người. Cô bắt đầu làm việc tại một nhà tắm công cộng dưới cái tên Sen. Tại đây, cô nhận được sự giúp đỡ của Haku, Lin, Kamaji và những người khác, đồng thời từng bước tìm lại sức mạnh để tiếp tục sống và vượt qua những thử thách\n",
-      "openingDate": "2026-12-04",
-      "status": "now"
-    },
-    {
       "id": "25093",
       "title": "Ngày Con Còn Mẹ",
       "titleEn": "Ngày Con Còn Mẹ",
@@ -1082,8 +1016,21 @@
       "trailerUrl": "https://www.youtube.com/watch?v=gihuep9BNSg",
       "autoplayTrailer": "https://cinema.momocdn.net/video/4986294605389273-nccm.mp4",
       "ratingPoint": 9,
-      "ratingTotal": 2851,
+      "ratingTotal": 2854,
       "momoReviews": [
+        {
+          "name": "Nguyễn Thị Trúc Ngân",
+          "avatar": "",
+          "point": 10,
+          "desc": "Phim hay ý nghĩa,nói lên tình cảm mẹ con gia đình rất thiêng liêng. Về kịch bản bộ phim chuyển cảnh quá nhanh nên không đẩy được cảm xúc khám giả một cách cao trào",
+          "tags": [
+            "Hài lòng"
+          ],
+          "images": [
+            "https://attachment.momocdn.net/social/72417744_1797780802_1235975ca3ce45c28f1ca07ee81f9ffe.jpg"
+          ],
+          "createdTime": "2026-12-20 22:33:26"
+        },
         {
           "name": "Đoàn Thị Thảo Nguyên",
           "avatar": "https://avatar.momocdn.net/avatar/09a4/669e7f5d14bd2261d225e305fd95ea3ed25dc29c729c0f3686b9eb3df599.png",
@@ -1115,21 +1062,6 @@
             "https://attachment.momocdn.net/social/69724590_1796867281_c2d1f06043e34ef2b31639945de88f05.jpg"
           ],
           "createdTime": "2026-12-10 08:48:04"
-        },
-        {
-          "name": "Cầm Văn Ngoan",
-          "avatar": "https://avatar.momocdn.net/avatar/9564/eca6c75885855302bf44a534aa336fd40fea16dd908630fa6c67be9a88ab.png",
-          "point": 10,
-          "desc": "Mẹ cũng chỉ là mẹ cũng có mẹ của mình, sau con còn mẹ hqy không con vẫn phải dạy con của con yêu con của con con 😂",
-          "tags": [
-            "Đáng xem",
-            "Khóc trôi rạp",
-            "Ý nghĩa"
-          ],
-          "images": [
-            "https://attachment.momocdn.net/social/59636849_1796841225_e087ce424b7743198961a7b6a2a68569.jpg"
-          ],
-          "createdTime": "2026-12-10 01:33:50"
         }
       ],
       "synopsis": "Có những đứa con dành cả tuổi thơ chỉ để chứng minh mình xứng đáng được yêu thương. Và cũng có những người mẹ dành cả đời để yêu con theo cách mà con chẳng thể nào hiểu nổi. Mây lớn lên với niềm tin sắt đá rằng trong tim bà Tím, anh Hai Pháo luôn là tất cả. Nỗi đau bị \"bỏ quên\" khiến cô biến mọi câu chuyện thành tranh cãi, dựng nên bức tường im lặng giữa hai mẹ con. Cho đến khi biến cố bất ngờ ập xuống, Mây mới bàng hoàng nhận ra: điều đau đớn nhất không phải là chưa từng được yêu, mà là cô đã dành trọn thanh xuân để trách một người mẹ... mà chưa từng thật sự hiểu bà. Khai thác góc nhìn chân thật về \"đứa con thừa\", NGÀY CON CÒN MẸ là hành trình giằng xé nhưng ấm áp, nhắc nhở chúng ta học cách tha thứ và yêu thương khi mọi thứ vẫn còn kịp.",
@@ -1211,7 +1143,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=i0hTaTpjqiE",
       "autoplayTrailer": "",
       "ratingPoint": 9.2,
-      "ratingTotal": 17,
+      "ratingTotal": 18,
       "momoReviews": [
         {
           "name": "Hồ Thị Bích Phượng",
@@ -1266,7 +1198,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=htNvpTfYMdk",
       "autoplayTrailer": "",
       "ratingPoint": 9.6,
-      "ratingTotal": 161,
+      "ratingTotal": 164,
       "momoReviews": [
         {
           "name": "Lê Hà Nguyên",
@@ -1331,7 +1263,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 27,
+      "ratingTotal": 31,
       "momoReviews": [],
       "synopsis": "EM (Phim Tết 2027) của đạo diễn Trấn Thành, sau các dự án: Bố Già, Nhà Bà Nữ, MAI, Bộ Tứ Báo Thủ, Thỏ Ơi.",
       "openingDate": "2027-02-06",
@@ -1349,7 +1281,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=By5yxQEZWWY",
       "autoplayTrailer": "https://cinema.momocdn.net/video/8029476261533521-inheritfl.mp4",
       "ratingPoint": 10,
-      "ratingTotal": 27,
+      "ratingTotal": 16,
       "momoReviews": [],
       "synopsis": "50 năm sau ngày mất tích, Woranart bất ngờ trở về nhà mà không hề già đi dù chỉ một ngày. Ở tuổi ngoài 80, bà xuất hiện trước gia đình với diện mạo của một người phụ nữ ngoài 30 tuổi - xinh đẹp, quyến rũ và mang đến cảm giác bất an khó lý giải. Nhưng bà không trở về một mình: lời nguyền truyền kiếp cũng theo chân bà xâm nhập vào gia đình. Như con rết độc hại âm thầm len lỏi, lời nguyền dần thao túng cuộc sống của từng thành viên, kéo tất cả vào vòng xoáy của một quá khứ, tội lỗi bị chôn vùi mà không ai có thể trốn chạy. Và mục tiêu tiếp theo của lời nguyền từ “Độc Phụ” Woranart chính là cô cháu gái 18 tuổi - Oui, người được chọn để trở thành “kẻ kế thừa”.",
       "openingDate": "2027-01-01",
@@ -1367,7 +1299,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 27,
+      "ratingTotal": 31,
       "momoReviews": [],
       "synopsis": "Thám Tử Kiên 2: Lời Nguyền Hoàng Kim chưa có ngày chiếu chính thức, dự kiến ra mắt 2026",
       "openingDate": "2027-02-06",
@@ -1385,7 +1317,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 26,
+      "ratingTotal": 30,
       "momoReviews": [],
       "synopsis": "Bộ Đôi Siêu Lầy là phim mới của Park Gyu Tae, đạo diễn Bỗng Dưng Trúng Số. Lần đầu đóng chung trên màn ảnh rộng, Kiều Minh Tuấn và Lê Dương Bảo Lâm vào vai hai người trái tính, bất đắc dĩ phải “thành đồng bọn” giữa Seoul. Sang Hàn Quốc tìm vợ, Tiến Minh (Kiều Minh Tuấn) tình cờ gặp Báu (Lê Dương Bảo Lâm), một anh đồng hương lắm chiêu cũng đang đi tìm người thương. Tưởng có bạn đồng hành thì dễ hơn, ai ngờ càng giúp nhau, cả hai càng lún sâu vào những chuyện dở khóc dở cười.",
       "openingDate": "2027-04-02",
@@ -1421,7 +1353,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 16,
+      "ratingTotal": 28,
       "momoReviews": [],
       "synopsis": "VÙNG TRỜI LỬA - GIAI THOẠI LỊCH SỬ VỀ SỰ KIỆN NÉM BOM DINH ĐỘC LẬP 1975  Lần đầu tiên đề tài không quân và đời sống phi công quân sự Việt Nam được khai thác trên màn ảnh rộng trong VÙNG TRỜI LỬA.  Bộ phim sẽ tái hiện giai thoại lịch sử tráng lệ về sự kiện chiến sĩ phi công Nguyễn Thành Trung ném bom vào Dinh Độc Lập tháng 4/1975.  VÙNG TRỜI LỬA dự kiến ra rạp dịp lễ 30.04.2027.",
       "openingDate": "2027-04-30",
@@ -1439,7 +1371,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=O0zSpteXv3E",
       "autoplayTrailer": "https://cinema.momocdn.net/video/8460865016937009-david.mp4",
       "ratingPoint": 8,
-      "ratingTotal": 25,
+      "ratingTotal": 22,
       "momoReviews": [],
       "synopsis": "Từ những khúc ca của người mẹ đến cuộc đối đầu với Goliath, hành trình của David – từ cậu bé chăn cừu bình dị trở thành vị vua được xức dầu – là hành trình vượt qua những thử thách về đức tin, lòng dũng cảm và tình yêu, với đỉnh điểm là trận chiến quyết định vận mệnh của cả một vương quốc.",
       "openingDate": "2026-12-25",
@@ -1457,7 +1389,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 34,
+      "ratingTotal": 19,
       "momoReviews": [],
       "synopsis": "Bộ phim lấy cảm hứng từ cuộc đời và sự nghiệp của xạ thủ Hoàng Xuân Vinh.",
       "openingDate": "2027-01-08",
@@ -1475,7 +1407,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 8.5,
-      "ratingTotal": 21,
+      "ratingTotal": 39,
       "momoReviews": [],
       "synopsis": "Lái Chị Vào Tim Em xoay quanh Diễm, nữ nhân viên U30 ngày ngày đi làm từ Bình Dương vào trung tâm thành phố. Để giải quyết chuyện đi lại, cô thuê Phúc – thầy dạy lái xe – làm tài xế riêng. Từ thỏa thuận đôi bên cùng có lợi, những chuyến xe mỗi ngày dần nảy sinh rung động tình cảm.",
       "openingDate": "2027-01-08",
@@ -1493,7 +1425,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=7Ptzhr16J9g",
       "autoplayTrailer": "",
       "ratingPoint": 8.9,
-      "ratingTotal": 28,
+      "ratingTotal": 33,
       "momoReviews": [],
       "synopsis": "Khi tờ tiền 10.000 yên mới với thiết kế Tháp Touto được phát hành và cả nước đang háo hức, Conan cùng Đội thám tử nhí, cùng với Tiến sĩ Agasa, Ran và Sonoko, đến thăm nhà máy Nagano của Cục In tiền Quốc gia Nhật Bản. Trong khi đó, tiền giả được phát hiện tại hiện trường một vụ giết người ở Tokyo, khiến Sở Cảnh sát Thủ đô phải thành lập ban điều tra. Khi việc lưu hành tiền giả mới chưa từng có tiền lệ khiến công chúng hoang mang, Conan và Heiji lên đường đến Osaka, nơi được cho là đã in ra tiền giả.",
       "openingDate": "2027-01-08",
@@ -1511,7 +1443,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=Iho_Pe9VqkM",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 20,
+      "ratingTotal": 36,
       "momoReviews": [],
       "synopsis": "Theo chân một gia tộc giàu có với vẻ ngoài hào nhoáng, nơi những rạn nứt dần lộ diện khi một linh hồn rết cổ xưa xâm nhập vào huyết mạch gia tộc.",
       "openingDate": "2027-01-01",
@@ -1529,7 +1461,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 27,
+      "ratingTotal": 18,
       "momoReviews": [],
       "synopsis": "Nghệ sĩ Hồng Đào và Steven Nguyễn lần đầu hóa thân mẹ con trong phim Người Mẹ Xấu. Câu chuyện kể về hành trình đầy éo le và khốc liệt của hai mẹ con bị xếp vào thành phần “bất hảo” trong xã hội. Khi người con muốn hoàn lương, một ân oán của người mẹ khiến anh phải bước vào trận chiến dữ dội nhất.",
       "openingDate": "2026-12-31",
@@ -1547,7 +1479,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=zhApeaHMvfs",
       "autoplayTrailer": "",
       "ratingPoint": 8.5,
-      "ratingTotal": 40,
+      "ratingTotal": 38,
       "momoReviews": [],
       "synopsis": "Các anh hùng của chúng ta từng thoát khỏi khu rừng rậm Jumanji luôn biến đổi, nhưng lần này, trò chơi sẽ tìm đến thế giới của chúng ta! Jumanji thoát khỏi chiếc máy chơi game, giải phóng sự hỗn loạn và những hiểm họa vào thế giới thực.",
       "openingDate": "2026-12-25",
@@ -1565,7 +1497,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 8.5,
-      "ratingTotal": 40,
+      "ratingTotal": 31,
       "momoReviews": [],
       "synopsis": "Những cuộc phiêu lưu đầy hứng khởi của Sư Tử, Thỏ, Mèo và những người bạn động vật khác. Họ lên đường trong hành trình ngập tràn tiếng cười và điều kỳ diệu để cứu lấy thế giới của mình hoặc tìm kiếm thứ gì đó quý giá. Trên đường đi, họ gặp những nhân vật mới bí ẩn và đối mặt với nhiều thử thách thử thách sức mạnh tình bạn.",
       "openingDate": "2026-12-25",
@@ -1583,7 +1515,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 37,
+      "ratingTotal": 15,
       "momoReviews": [],
       "synopsis": "Một bộ phim của đạo diễn Lê Văn Kiệt, lấy cảm hứng từ cuộc đời nữ anh hùng Võ Thị Sáu. Dự kiến khởi chiếu 2027.",
       "openingDate": "2027-09-02",
@@ -1601,7 +1533,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 40,
+      "ratingTotal": 20,
       "momoReviews": [],
       "synopsis": "Câu chuyện gia đình giữa người con cả và người con thứ và các xung đột bên trong mái ấm tưởng chừng rất bình yên.",
       "openingDate": "2027-02-26",
@@ -1619,7 +1551,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=JciwN7x6mB8",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 35,
+      "ratingTotal": 41,
       "momoReviews": [],
       "synopsis": "JJ bắt đầu cuộc phiêu lưu lớn nhất cuộc đời mình: ngày đầu tiên đến trường mẫu giáo! Thế nhưng, ngay trong ngày đầu nhập học, JJ phát hiện chú gấu bông Boba yêu quý đã biến mất. Cùng những người bạn Cody, CeCe và Nina, JJ bắt đầu hành trình truy tìm Boba, đưa cả nhóm đến một vùng đất diệu kỳ do Công chúa Harmony cai trị. Tại đây, cô đã tạo nên một thế giới với luật lệ duy nhất: Cấm ca hát!",
       "openingDate": "2027-02-19",
@@ -1637,7 +1569,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=8untGwjhtYQ",
       "autoplayTrailer": "",
       "ratingPoint": 8,
-      "ratingTotal": 35,
+      "ratingTotal": 31,
       "momoReviews": [],
       "synopsis": "Lấy cảm hứng từ những truyền thuyết đô thị học đường đầy ám ảnh, Nhất Quỷ Nhì Ma xoay quanh An (Phạm Hà Minh Thư), nữ sinh mới chuyển đến trường Trí Thiện và được xếp ngồi vào chiếc bàn từng thuộc về Sương (Khazsak) – nữ sinh đã qua đời trong một cái chết bí ẩn.  Từ đây, An liên tục chứng kiến những hiện tượng tâm linh kỳ quái, bị cuốn vào lời nguyền chết chóc cùng hàng loạt bí mật đen tối ẩn giấu sau vẻ ngoài bình thường của ngôi trường. An không còn là chính mình. Thân xác cô trở thành công cụ trả thù tàn bạo dưới sự thao túng, biến không khí trường học thành cơn ác mộng đẫm máu. Liệu An có thể thức tỉnh để phá vỡ giao ước quỷ dữ, hay sẽ vĩnh viễn đánh mất linh hồn mình trong đêm tối!",
       "openingDate": "2027-01-15",
@@ -1655,7 +1587,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=FXrzM2SzN0o",
       "autoplayTrailer": "https://cinema.momocdn.net/video/7408939413423697-tcdm.mp4",
       "ratingPoint": 9,
-      "ratingTotal": 37,
+      "ratingTotal": 38,
       "momoReviews": [],
       "synopsis": "Trung – một người đàn ông mang theo quá khứ nhiều biến động – bước vào hành trình tìm kiếm một con đường mới giữa thế giới của tiền bạc, quyền lực, tội phạm và những ràng buộc gia đình.",
       "openingDate": "2027-01-01",
@@ -1673,7 +1605,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=sjLK-uc_axg",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 24,
+      "ratingTotal": 17,
       "momoReviews": [],
       "synopsis": "Nội dung phim sẽ được công bố sau.",
       "openingDate": "2027-04-09",
@@ -1691,7 +1623,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=KsIH4VIRoB4",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 28,
+      "ratingTotal": 39,
       "momoReviews": [],
       "synopsis": "Sau khi cha qua đời, ba anh chị em cùng nhau thực hiện chuyến đi thuyền để rải tro cốt của ông. Thế nhưng, họ vô tình xâm nhập vào địa bàn săn mồi của hai kẻ sát nhân đeo mặt nạ bí ẩn. Giờ đây, cả ba phải chiến đấu để giành giật sự sống trên chiếc thuyền máy đang hỏng hóc giữa vùng nước mênh mông.",
       "openingDate": "2027-01-15",
@@ -1709,7 +1641,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 27,
+      "ratingTotal": 18,
       "momoReviews": [],
       "synopsis": "Lấy cảm hứng từ những chiến công của Đoàn 10 Đặc công Rừng Sác. Dự kiến ra rạp năm 2027.",
       "openingDate": "2027-04-16",
@@ -1727,7 +1659,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 16,
+      "ratingTotal": 21,
       "momoReviews": [],
       "synopsis": "Từ đạo diễn của LẦU CHÚ HỎA, truyền thuyết về \"BÀ GIÀ ÁO ĐỎ\" sẽ chính thức bước ra từ bóng tối, gieo rắc cơn ác mộng chân thực và tàn khốc hơn bao giờ hết!",
       "openingDate": "2027-04-16",
@@ -1745,7 +1677,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=CL1EFACsWag",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 38,
+      "ratingTotal": 36,
       "momoReviews": [],
       "synopsis": "Lấy bối cảnh nước Anh thế kỷ XIII, câu chuyện xoay quanh một ngôi làng hẻo lánh bị một sinh vật bí ẩn săn đuổi. Khi các vụ tấn công ngày càng gia tăng, những truyền thuyết dân gian cổ xưa và mê tín dị đoan dần hòa lẫn vào hiện thực kinh hoàng. Dù chi tiết cốt truyện vẫn được giữ kín, bộ phim hứa hẹn mang đến một góc nhìn lịch sử u ám và chân thực về huyền thoại người sói.",
       "openingDate": "2027-02-26",
@@ -1763,7 +1695,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 8,
-      "ratingTotal": 27,
+      "ratingTotal": 22,
       "momoReviews": [],
       "synopsis": "Tấm trở lại. Nhưng lần này… trong cung cấm rùng rợn và khốc liệt hơn bao giờ hết.",
       "openingDate": "2027-02-06",
@@ -1799,7 +1731,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=HnWvg90lQt8",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 36,
+      "ratingTotal": 32,
       "momoReviews": [],
       "synopsis": "Zelie và anh trai cô, Tzain, liên minh với con gái của nhà vua là Công chúa Amari cùng hoàng tử Inan để đứng lên chống lại sự cai trị tàn bạo của ông.",
       "openingDate": "2027-01-22",
@@ -1817,7 +1749,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 31,
+      "ratingTotal": 18,
       "momoReviews": [],
       "synopsis": "Lấy cảm hứng từ cuộc đào hầm vượt ngục chấn động nhất ở địa ngục trần gian Nhà lao Cây Dừa Phú Quốc mùa Xuân năm 1969 - nơi quái vật khát máu nhất cũng không thể ngăn những con người Việt Nam chọn chết để tự do.",
       "openingDate": "2027-12-31",
@@ -1853,7 +1785,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=gnm4HgIAVmU",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 15,
+      "ratingTotal": 39,
       "momoReviews": [],
       "synopsis": "Một thiên tài giàu có với sở thích mạo hiểm bị cuốn vào trò chơi mèo vờn chuột đầy quyến rũ, nơi những phi vụ táo bạo, sự lừa dối và sức hút nguy hiểm đan xen với nhau.",
       "openingDate": "2027-03-05",
@@ -1871,7 +1803,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 8,
-      "ratingTotal": 26,
+      "ratingTotal": 20,
       "momoReviews": [],
       "synopsis": "Phim có sự góp mặt của Đỗ Nhật Hoàng và Mie, dự kiến ra rạp vào mùa Valentines 2027.",
       "openingDate": "2027-02-19",
@@ -1889,7 +1821,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 32,
+      "ratingTotal": 27,
       "momoReviews": [],
       "synopsis": "Sau cú hit phòng vé Truy Tìm Long Diên Hương, ekip và đạo diễn Dương Minh Chiến lần đầu tham gia đường đua phim Tết. Một thời đại nghĩa hiệp sắp được mở ra. Tác phẩm võ hiệp hành động được phối hợp thực hiện bởi Bluebells Studios và ActionC.",
       "openingDate": "2027-02-06",
@@ -1907,7 +1839,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 41,
+      "ratingTotal": 37,
       "momoReviews": [],
       "synopsis": "Lấy cảm hứng từ những cuộc vượt ngục huyền thoại thời kháng chiến chống Mỹ. Dự kiến ra rạp Tết 2027.",
       "openingDate": "2027-02-06",
@@ -1925,7 +1857,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 8,
-      "ratingTotal": 20,
+      "ratingTotal": 22,
       "momoReviews": [],
       "synopsis": "Phim điện ảnh học đường mang phong cách Dark Academia đầu tiên tại Việt Nam. Dự kiến khởi chiếu vào mùa xuân 2027.",
       "openingDate": "2027-01-29",
@@ -1943,7 +1875,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 8.8,
-      "ratingTotal": 39,
+      "ratingTotal": 34,
       "momoReviews": [],
       "synopsis": "Phim Điện Ảnh Việt Nam Của 1977 Vlog",
       "openingDate": "2027-01-08",
@@ -1961,7 +1893,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=gDJ-ini7fF0",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 24,
+      "ratingTotal": 30,
       "momoReviews": [],
       "synopsis": "Digory Kirke và Polly Plummer vô tình phát hiện ra những chiếc nhẫn ma thuật của người chú độc ác Andrew. Chiếc nhẫn đưa hai đứa trẻ du hành qua các thế giới song song, vô tình đánh thức phù thủy Jadis độc ác từ một hành tinh đang lụi tàn, và cuối cùng đặt chân đến một vùng đất trống rỗng, nơi chúng được chứng kiến sư tử Aslan dùng tiếng hát để khai sinh ra vương quốc Narnia.",
       "openingDate": "2027-02-12",
@@ -1979,7 +1911,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=iIEYfH-jg1Y",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 41,
+      "ratingTotal": 30,
       "momoReviews": [],
       "synopsis": "Mười ba năm trước, nữ thanh tra cảnh sát New York Julie Miller (Scarlett Johansson) đã chấm dứt chuỗi tội ác kinh hoàng của Cha Chủ Nhật (Father Sunday), kẻ sát nhân hàng loạt tôn thờ quỷ Satan. Vụ án đưa Julie trở thành người hùng, nhưng cũng khiến cô ngày càng vùi mình vào công việc. Tưởng rằng những ký ức đen tối đã được chôn vùi cùng tên sát nhân, Julie bất ngờ bị kéo trở lại quá khứ khi một kẻ giết người mới dùng máu của một lễ sinh để viết tên cô lên những bức tường trong hầm mộ của nhà thờ. Để lần theo dấu vết kẻ sát nhân, Julie hợp tác với Cha William (ngôi sao “Backrooms” Chiwetel Ejiofor), cựu tuyên úy nhà tù từng nghe lời thú tội cuối cùng của Father Sunday, cùng Gina Restrepo (Sasha Calle), nữ thanh tra trẻ sắc sảo mới vào nghề. Càng đào sâu điều tra, họ càng phát hiện mối liên kết bí ẩn giữa nhiều thế hệ sát nhân hàng loạt, từ H. H. Holmes đến Zodiac Killer (Sát nhân Hoàng đạo). Dường như đằng sau những vụ án tưởng chừng riêng biệt là một thế lực tà ác vượt xa giới hạn của thế giới con người, có khả năng hủy hoại mọi thứ, kể cả những người Julie yêu thương nhất.",
       "openingDate": "2027-03-12",
@@ -1997,7 +1929,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 39,
+      "ratingTotal": 37,
       "momoReviews": [],
       "synopsis": "Sau nhiều năm len lỏi giữa thành phố đầy kênh rạch và mê tín, một chú mèo đen tên Nero bắt đầu tự hỏi liệu mình có đang sống đúng cuộc đời hay không. Mang nợ một ông trùm mèo địa phương, Nero rơi vào tình thế khó xử và buộc phải xây dựng một tình bạn hoàn toàn không ngờ tới — mối gắn kết có thể cuối cùng sẽ dẫn cậu đến với mục đích sống của mình, nếu Venice không quật ngã cậu trước.",
       "openingDate": "2027-03-05",
@@ -2015,7 +1947,7 @@
       "trailerUrl": "https://www.youtube.com/watch?v=Swiz1XyfhcI",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 24,
+      "ratingTotal": 38,
       "momoReviews": [],
       "synopsis": "Shrek và Lừa lại cùng nhau bước vào một chuyến phiêu lưu náo nhiệt giữa thành phố lớn, lần này là tại vùng đất thần tiên Xa Tít Xa Tít.",
       "openingDate": "2027-07-02",
@@ -2069,7 +2001,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 26,
+      "ratingTotal": 34,
       "momoReviews": [],
       "synopsis": "Lấy bối cảnh giữa hai phần phim The Hobbit và The Lord of the Rings, Strider và Gandalf cùng lên đường truy tìm Gollum – người Hobbit đã bị tha hóa, nhằm tìm hiểu thêm về chiếc nhẫn mà Bilbo Baggins đang sở hữu.",
       "openingDate": "2027-12-17",
@@ -2105,7 +2037,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 18,
+      "ratingTotal": 15,
       "momoReviews": [],
       "synopsis": "Một bộ phim của Điện ảnh Công an Nhân dân. Dự kiến khởi chiếu 30/04/2027.",
       "openingDate": "2027-04-30",
@@ -2123,7 +2055,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 9,
-      "ratingTotal": 27,
+      "ratingTotal": 19,
       "momoReviews": [],
       "synopsis": "Tác phẩm xoay quanh câu chuyện về tình thân trong nghịch cảnh. Nhân vật trung tâm là Giang và Gấm, hai chị em ruột lạc nhau trong chiến tranh. Ngày gặp lại, họ phát hiện ra cả hai giờ ở hai đầu chiến tuyến. Giữa những tình huống ngàn cân treo sợi tóc, họ đứng giữa nhiều giằng xé khi phía bên kia là máu mủ tình thân.",
       "openingDate": "2027-04-30",
@@ -2159,7 +2091,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 8,
-      "ratingTotal": 18,
+      "ratingTotal": 41,
       "momoReviews": [],
       "synopsis": "Sau cái chết bí ẩn của cha trong ngôi nhà mới xây, Ân quyết định ghi lại những hiện tượng tâm linh kỳ quái liên tục xảy ra quanh mình. Nhưng càng đào sâu sự thật, anh vô tình phát hiện một nghi lễ cấm kỵ ghê rợn đang ẩn náu bên trong ngôi nhà - thứ đã liên kết nơi đây với hàng loạt hiện tượng siêu nhiên bí ẩn mà người đời gọi là Bùa Lỗ Ban.",
       "openingDate": "2026-12-25",
@@ -2177,7 +2109,7 @@
       "trailerUrl": "https://homepage.momocdn.net/default/s/no-image-momo.jpg",
       "autoplayTrailer": "",
       "ratingPoint": 8.8,
-      "ratingTotal": 34,
+      "ratingTotal": 39,
       "momoReviews": [],
       "synopsis": "Phim điện ảnh đầu tiên của Việt Nam về hầu đồng.",
       "openingDate": "2026-12-04",
@@ -2746,7 +2678,7 @@
   ],
   "cinemasByCity": {
     "1": {
-      "fetchedAt": "2026-12-19T21:12:20.257Z",
+      "fetchedAt": "2026-12-20T21:30:04.263Z",
       "cinemas": [
         {
           "id": "565",
@@ -3156,7 +3088,7 @@
       ]
     },
     "32": {
-      "fetchedAt": "2026-12-19T21:12:21.995Z",
+      "fetchedAt": "2026-12-20T21:30:06.082Z",
       "cinemas": [
         {
           "id": "521",
@@ -3242,7 +3174,7 @@
       ]
     },
     "47": {
-      "fetchedAt": "2026-12-19T21:12:23.685Z",
+      "fetchedAt": "2026-12-20T21:30:07.872Z",
       "cinemas": [
         {
           "id": "223",
@@ -3319,7 +3251,7 @@
       ]
     },
     "48": {
-      "fetchedAt": "2026-12-19T21:12:18.200Z",
+      "fetchedAt": "2026-12-20T21:30:02.087Z",
       "cinemas": [
         {
           "id": "215",
@@ -3396,7 +3328,7 @@
       ]
     },
     "49": {
-      "fetchedAt": "2026-12-19T21:12:25.404Z",
+      "fetchedAt": "2026-12-20T21:30:09.724Z",
       "cinemas": [
         {
           "id": "11",
